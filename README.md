@@ -1,2 +1,0 @@
-# Logapriya-
-Student grievance cell
